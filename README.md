@@ -99,6 +99,9 @@ If you use the Structure Relaxor, please cite:
 - Batatia, I. et al. Cross Learning between Electronic Structure Theories for Unifying Molecular, Surface, and Inorganic Crystal Foundation Force Fields. arXiv:2510.25380 (2025) (MACE-MH-1; released under the ASL, Academic Software License).
 - Batatia, I. et al. A foundation model for atomistic materials chemistry. J. Chem. Phys. 163 (18), 2025 (MACE-MP-0).
 
+## Citation
+If you used Padarth Khoj Package, Please cite: Machine Learning-Assisted Graphical User Interface “Padarth Khoj” for Designing Carbon-Based Bifunctional Electrocatalysts; Arupjyoti Pathak, Mukaddar Sk, Om Jadhav, Samrit Kumar Maity, Ranjit Thapa*; Chemistry of Materials, 2026, 38, 9, 4489-4499. <https://doi.org/10.1021/acs.chemmater.5c03142>
+
 ## Note
 The desktop app can use your own Python environment for the Relaxor; the web version never does (the server runs only its own interpreter).
 
