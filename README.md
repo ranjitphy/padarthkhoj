@@ -87,7 +87,7 @@ tests/            engine, browser and security tests
 
 - Founder: PROF. RANJIT THAPA. Main Line Developer: ARUPJYOTI PATHAK.
 - Source: <https://github.com/ranjitphy/padarthkhoj>
-- Padarth Khoj Tool: <https://coderontheroad.github.io/padarthkhoj-tools/>
+- Padarth Khoj Tool: <https://coderontheroad.github.io/padarthkhoj-tools/v2/>
 - Developer of Padarth Khoj Tool: SOURAV GHOSH
 
 ## Citation of the Structure Relaxor components
