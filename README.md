@@ -100,9 +100,9 @@ If you use the Structure Relaxor, please cite:
 - Batatia, I. et al. A foundation model for atomistic materials chemistry. J. Chem. Phys. 163 (18), 2025 (MACE-MP-0).
 
 ## Citation
-If you used Padarth Khoj Package, Please cite: Machine Learning-Assisted Graphical User Interface “Padarth Khoj” for Designing Carbon-Based Bifunctional Electrocatalysts; Arupjyoti Pathak, Mukaddar Sk, Om Jadhav, Samrit Kumar Maity, Ranjit Thapa*; Chemistry of Materials, 2026, 38, 9, 4489-4499. <https://doi.org/10.1021/acs.chemmater.5c03142>
+If you used Padarth Khoj Package, Please cite: Machine Learning-Assisted Graphical User Interface “Padarth Khoj” for Designing Carbon-Based Bifunctional Electrocatalysts; Arupjyoti Pathak, Mukaddar Sk, Om Jadhav, Samrit Kumar Maity, Ranjit Thapa*; Chemistry of Materials, 2026, 38, 9, 4489-4499: <https://doi.org/10.1021/acs.chemmater.5c03142>
 
-If you used Padarth Khoj Tools then cite, Padarthkhoj Tools: Platform-Independent Web-Based, Plugin for AI/ML-Assisted Pipeline in Material Discovery; Sourav Ghosh, Om Jadhav, Ranjit Thapa*; ACS Applied Energy Materials, 2026. <https://doi.org/10.1021/acsaem.6c03654>
+If you used Padarth Khoj Tools then cite, Padarthkhoj Tools: Platform-Independent Web-Based, Plugin for AI/ML-Assisted Pipeline in Material Discovery; Sourav Ghosh, Om Jadhav, Ranjit Thapa*; ACS Applied Energy Materials, 2026: <https://doi.org/10.1021/acsaem.6c03654>
 
 ## Note
 The desktop app can use your own Python environment for the Relaxor; the web version never does (the server runs only its own interpreter).
