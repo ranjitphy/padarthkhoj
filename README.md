@@ -40,7 +40,7 @@ GitHub Pages cannot host this app because it needs a Python backend; use any hos
 - **Structure Relaxor**: choose `POSCAR`, `INCAR`, `KPOINTS` (or all three at once), edit the INCAR if needed, *Relax structure*. Save the `CONTCAR` or a ZIP of all outputs, or send the result to the DOS Predictor.
   - `KPOINTS` is accepted and kept with the outputs but **not used**: MACE is a force field and has no k-point mesh.
   - Used INCAR tags: `NSW`, `IBRION`, `ISIF`, `EDIFFG`, `PSTRESS`, `IVDW`. MD (`IBRION = 0`), phonons and NEB are rejected.
-  - Model and head: MACE-MH-1 (default) is a multi-head model; the **Head** field selects the level of theory (`omat_pbe` default, `oc20_usemppbe` surfaces and adsorbates, `matpes_r2scan`, `omol`, `spice_wB97M`, `mp_pbe_refit_add`). MACE-MP-0 is also available. MACE-MH-1 is released under the ASL (Academic Software License): check its terms before commercial use.
+  - Model and head: MACE-MH-1 (default) is a multi-head model; the **Head** field selects the level of theory (`omat_pbe` default, `oc20_usemppbe` surfaces and adsorbates, `matpes_r2scan`, `omol`, `spice_wB97M`, `mp_pbe_refit_add`). MACE-MP-0 is also available. MACE-MH-1 is released under the ASL (Academic Software License): restricted for commercial use, check its terms and conditions.
   - Precision: float32 is noticeably faster on CPU; the default is float64 on CPU.
   - The first step is the slowest; importing PyTorch and MACE can take a minute or two the first time. The page shows the current phase and elapsed time.
   - These are surrogate-model results: check important structures with DFT.
